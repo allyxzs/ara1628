@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "name": "Onion cells",
+      "group": "plant",
+      "objective": 40,
+      "eyepiece": 10,
+      "minutes": 25
+    },
+    {
+      "name": "Pond water",
+      "group": "microbes",
+      "objective": 10,
+      "eyepiece": 10,
+      "minutes": 30
+    },
+    {
+      "name": "Leaf surface",
+      "group": "plant",
+      "objective": 4,
+      "eyepiece": 10,
+      "minutes": 15
+    },
+    {
+      "name": "Fabric fibers",
+      "group": "materials",
+      "objective": 20,
+      "eyepiece": 10,
+      "minutes": 10
+    },
+    {
+      "name": "Crystal slide",
+      "group": "minerals",
+      "objective": 100,
+      "eyepiece": 10,
+      "minutes": 20
+    }
+  ]
+}
